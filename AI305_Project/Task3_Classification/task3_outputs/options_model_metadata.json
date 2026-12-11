@@ -1,0 +1,45 @@
+{
+  "target": "Options",
+  "best_model_name": "Random Forest",
+  "best_params": {
+    "model__max_depth": "20",
+    "model__min_samples_leaf": "1",
+    "model__n_estimators": "400"
+  },
+  "classes": [
+    "Full",
+    "Semi Full",
+    "Standard"
+  ],
+  "features": [
+    "Make",
+    "Type",
+    "Year",
+    "Origin",
+    "Color",
+    "Engine_Size",
+    "Fuel_Type",
+    "Gear_Type",
+    "Mileage",
+    "Region",
+    "Price"
+  ],
+  "numeric_features": [
+    "Mileage",
+    "Price",
+    "Year",
+    "Engine_Size"
+  ],
+  "categorical_features": [
+    "Make",
+    "Type",
+    "Origin",
+    "Color",
+    "Fuel_Type",
+    "Gear_Type",
+    "Region"
+  ],
+  "predict_returns": "class label string (Standard / Semi Full / Full)",
+  "sklearn_version": "1.9.0",
+  "random_state": 42
+}

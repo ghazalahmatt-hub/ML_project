@@ -1,0 +1,6 @@
+Model,Best CV RMSE (log SAR),Best Parameters
+SVR,0.30335237447572155,"{'model__C': 10, 'model__epsilon': 0.1, 'model__gamma': 'scale', 'model__kernel': 'rbf'}"
+Random Forest,0.34357063222314244,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}"
+MLP,0.39853425131464965,"{'model__alpha': 0.01, 'model__hidden_layer_sizes': (100,), 'model__learning_rate_init': 0.001}"
+Linear Regression,0.40060868840735325,{'model__fit_intercept': False}
+Decision Tree,0.44211966553389637,"{'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__min_samples_split': 2}"

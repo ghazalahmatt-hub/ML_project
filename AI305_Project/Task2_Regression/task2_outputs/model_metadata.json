@@ -1,0 +1,37 @@
+{
+    "best_model_name": "SVR",
+    "features": [
+        "Make",
+        "Type",
+        "Year",
+        "Origin",
+        "Color",
+        "Options",
+        "Engine_Size",
+        "Fuel_Type",
+        "Gear_Type",
+        "Mileage",
+        "Region"
+    ],
+    "numeric_features": [
+        "Year",
+        "Engine_Size",
+        "Mileage"
+    ],
+    "categorical_features": [
+        "Make",
+        "Type",
+        "Origin",
+        "Color",
+        "Options",
+        "Fuel_Type",
+        "Gear_Type",
+        "Region"
+    ],
+    "target": "Price",
+    "target_transform": "log1p",
+    "prediction_inverse_transform": "expm1",
+    "min_price": 5000,
+    "sklearn_version": "1.9.0",
+    "random_state": 42
+}

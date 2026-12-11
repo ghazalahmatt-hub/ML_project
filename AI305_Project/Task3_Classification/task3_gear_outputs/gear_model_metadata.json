@@ -1,0 +1,26 @@
+{
+  "target": "Gear_Type",
+  "best_model_name": "Random Forest",
+  "best_params": {
+    "model__max_depth": "None",
+    "model__min_samples_leaf": "1"
+  },
+  "features": [
+    "Make",
+    "Type",
+    "Year",
+    "Origin",
+    "Color",
+    "Options",
+    "Engine_Size",
+    "Fuel_Type",
+    "Mileage",
+    "Region",
+    "Price"
+  ],
+  "classes": [
+    "Automatic",
+    "Manual"
+  ],
+  "sklearn_version": "1.9.0"
+}
